@@ -93,7 +93,7 @@ features:
       content : "**Accessible** - all sessions are held online, wherever you are"  
       
 ################### Testimonial ########################
-testimonial2:
+testimonial1:
   enable : true
   heading : "🕊 Client Words"
   title_testimonial : "Releasing Stress and Finding Relief"
