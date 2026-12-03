@@ -59,3 +59,7 @@ url = "/terms-conditions"
 [[footer_right]]
 name = "Disclaimer"
 url = "/disclaimer"
+
+[[footer_right]]
+name = "Cookie Settings"
+url = "/privacy-policy/#cookie-settings"

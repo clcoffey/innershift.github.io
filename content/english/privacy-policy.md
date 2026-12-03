@@ -6,7 +6,7 @@ description: "This is meta description"
 draft: false
 ---
 
-_Effective Date: 15 October 2025_
+_Effective Date: 15 October 2025 (updated December 2026)_
 
 This Privacy Policy explains how InnerShift collects, uses, and protects your personal information.
 #### 1. Information I Collect
@@ -34,7 +34,11 @@ Deliver the services you’ve requested (e.g., scheduling systems, payment proce
 Comply with legal obligations
 
 #### 5. Cookies and Analytics
-This website may use cookies and analytics to understand traffic and improve the user experience. You can adjust cookie preferences in your browser at any time.
+This website uses the Meta Pixel, a tool from Meta Platforms Ireland Ltd (the company behind Facebook and Instagram), to understand how people find InnerShift and to measure and improve my ads. The Pixel sets cookies and shares information about your visit (such as the pages you view and buttons you click) with Meta.
+
+The Pixel only runs if you click "Accept" in the cookie banner. If you click "Decline", no Meta cookies are set. Your choice is remembered on your device for six months, and you can change it at any time using the [Cookie Settings](#cookie-settings) link at the bottom of every page. You can also clear cookies in your browser.
+
+Meta's own use of this information is covered by [Meta's Privacy Policy](https://www.facebook.com/privacy/policy/).
 
 #### 6. Your Rights
 Depending on your location, you may have the right to:

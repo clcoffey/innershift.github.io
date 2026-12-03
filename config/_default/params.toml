@@ -25,9 +25,14 @@ career_form_action = "#"
 google_tag_manager = "" # example: G-XXXXXXXXXX
 # custom script on header, example: custom_script= "<script>console.log(\"Hello World\")</script>" 
 custom_script = ""
+# Meta (Facebook) Pixel ID, from Meta Events Manager. Leave empty to turn the Pixel and the cookie banner off.
+# The Pixel only loads after a visitor clicks "Accept" (see themes/bigspring-light/layouts/partials/innershift-consent.html).
+meta_pixel_id = "2340222683401225"
+
 # copyright
 theme_copyright = true
-copyright = "© 2025 InnerShift — Cristina Coffey. All rights reserved."
+# {year} is replaced with the current year every time the site is built
+copyright = "© {year} InnerShift — Cristina Coffey. All rights reserved."
 
 theme_copyright_disclaimer = true
 copyright_disclaimer = "This website and coaching services are for informational and personal development purposes only and are not a substitute for therapy or medical treatment."
@@ -93,7 +98,7 @@ baidu = ""    # Your verification code
 facebook = "" # Your verification code
 mastodon = "" # Your verification code
 
-# cookies
+# cookies (theme's old notice-only banner, now replaced by themes/bigspring-light/layouts/partials/innershift-consent.html)
 # cookies module: https://github.com/gethugothemes/hugo-modules/tree/master/components/cookie-consent
 [cookies]
 enable = true
