@@ -27,7 +27,7 @@ google_tag_manager = "" # example: G-XXXXXXXXXX
 custom_script = ""
 # Meta (Facebook) Pixel ID, from Meta Events Manager. Leave empty to turn the Pixel and the cookie banner off.
 # The Pixel only loads after a visitor clicks "Accept" (see themes/bigspring-light/layouts/partials/innershift-consent.html).
-meta_pixel_id = "2340222683401225"
+meta_pixel_id = "1738353004591918"
 
 # copyright
 theme_copyright = true
