@@ -1,0 +1,120 @@
+{{/*
+  InnerShift cookie consent + Meta Pixel.
+  Replaces the theme's notice-only cookie banner.
+  The Meta Pixel loads ONLY after the visitor clicks "Accept".
+  Nothing shows and nothing loads until meta_pixel_id is set in config/_default/params.toml.
+  Visitors can change their choice with any link to "#cookie-settings".
+*/}}
+{{ with site.Params.meta_pixel_id }}
+<div id="is-consent" class="is-consent" role="dialog" aria-live="polite" aria-label="Cookie choices" hidden>
+  <p class="mb-3">
+    I'd like to use cookies (the Meta Pixel) to see how people find InnerShift and to measure my Facebook ads.
+    They only run if you say yes. <a href="{{ "privacy-policy/" | relLangURL }}">Privacy policy</a>
+  </p>
+  <div class="is-consent-buttons">
+    <button type="button" class="btn btn-sm btn-primary" data-consent="granted">Accept</button>
+    <button type="button" class="btn btn-sm btn-primary" data-consent="denied">Decline</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  var PIXEL_ID = "{{ . }}";
+  var KEY = "innershift-consent";
+  var MAX_AGE_DAYS = 180;
+  var box = document.getElementById("is-consent");
+
+  function readChoice() {
+    try {
+      var saved = JSON.parse(localStorage.getItem(KEY) || "null");
+      if (!saved) return null;
+      if (Date.now() - saved.at > MAX_AGE_DAYS * 864e5) return null;
+      return saved.choice;
+    } catch (e) { return null; }
+  }
+
+  function saveChoice(choice) {
+    try { localStorage.setItem(KEY, JSON.stringify({ choice: choice, at: Date.now() })); } catch (e) {}
+  }
+
+  function loadPixel() {
+    if (window.fbq) return;
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', PIXEL_ID);
+    fbq('track', 'PageView');
+  }
+
+  function removeMetaCookies() {
+    ["_fbp", "_fbc"].forEach(function (name) {
+      var host = location.hostname;
+      var domains = ["", host, "." + host, "." + host.replace(/^www\./, "")];
+      domains.forEach(function (d) {
+        document.cookie = name + "=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/" + (d ? "; domain=" + d : "");
+      });
+    });
+  }
+
+  function show() { box.hidden = false; }
+  function hide() { box.hidden = true; }
+
+  box.addEventListener("click", function (e) {
+    var btn = e.target.closest("[data-consent]");
+    if (!btn) return;
+    var choice = btn.getAttribute("data-consent");
+    var before = readChoice();
+    saveChoice(choice);
+    hide();
+    if (choice === "granted") {
+      loadPixel();
+    } else {
+      removeMetaCookies();
+      if (before === "granted") location.reload();
+    }
+  });
+
+  // "Cookie settings" links reopen the choice
+  document.addEventListener("click", function (e) {
+    var link = e.target.closest('a[href$="#cookie-settings"]');
+    if (link) { e.preventDefault(); show(); return; }
+
+    // Count clicks on booking buttons (only when the Pixel is running)
+    var tracked = e.target.closest("[data-pixel-event]");
+    if (tracked && window.fbq && readChoice() === "granted") {
+      fbq("track", tracked.getAttribute("data-pixel-event"));
+    }
+  });
+
+  var choice = readChoice();
+  if (choice === "granted") loadPixel();
+  else if (choice === null) show();
+  if (location.hash === "#cookie-settings") show();
+})();
+</script>
+
+<style>
+  .is-consent {
+    position: fixed;
+    left: 1.5rem;
+    bottom: 1.5rem;
+    z-index: 9999;
+    padding: 1.5rem;
+    background-color: #fff;
+    color: #333;
+    width: 26rem;
+    max-width: calc(100% - 3rem);
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(52, 76, 61, 0.18);
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  .is-consent[hidden] { display: none; }
+  .is-consent a { color: #3F7A57; text-decoration: underline; }
+  .is-consent-buttons { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+  .dark .is-consent { background-color: #222; color: #ddd; }
+  .dark .is-consent a { color: #8FC0A2; }
+</style>
+{{ end }}

@@ -1,0 +1,141 @@
+{{ define "main" }}
+{{ $link := .Params.booking_link | default "https://cal.com/cristina-coffey/alignment" }}
+{{ $label := .Params.button_label | default "Book your free Alignment Call" }}
+
+<!-- hero -->
+{{ with .Params.hero }}
+<section class="banner bg-light">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-9 mx-auto text-center">
+        {{ with .eyebrow }}
+        <p class="mb-3" style="font-size: 15px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; font-variant-numeric: lining-nums; color: #344C3D;">{{ . }}</p>
+        {{ end }}
+        <h1 class="mb-4">
+          <span style="color:#000000;">{{ .title_first }}</span><span style="color:#50956D;">{{ .title_second }}</span>
+        </h1>
+        <p class="mb-4" style="font-size: 21px;">{{ .content | markdownify }}</p>
+        <a href="{{ $link | safeURL }}" class="btn btn-primary" target="_blank" rel="noopener" data-pixel-event="Contact">{{ $label }}</a>
+        {{ with .note }}
+        <p class="mt-3 mb-0" style="font-size: 16px; color: #555;">{{ . }}</p>
+        {{ end }}
+        {{ with .quote }}
+        <figure class="mt-5 mb-4 mx-auto d-flex align-items-center justify-content-center gap-3 text-start" style="max-width: 560px;">
+          {{ with $.Params.hero.quote_image }}
+          <div style="flex: 0 0 56px;">{{ partial "image" (dict "Src" . "Alt" $.Params.hero.quote_name "Class" "rounded-circle" "Command" "Fill" "Size" "112x112") }}</div>
+          {{ end }}
+          <div>
+            <blockquote class="mb-1" style="font-size: 16px; font-style: italic; color: #333; border: 0; padding: 0; margin: 0;">“{{ . }}”</blockquote>
+            <figcaption style="font-size: 14px; color: #555;">{{ $.Params.hero.quote_name }}</figcaption>
+          </div>
+        </figure>
+        {{ end }}
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}
+
+<!-- this might be for you -->
+{{ with .Params.for_you }}
+<section class="section">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8 col-12">
+        <h2 class="section-title text-center mb-4">{{ .title | markdownify }}</h2>
+        <ul style="font-size: 18px; line-height: 1.9; color: #333;">
+          {{ range .items }}<li class="mb-2">{{ . | markdownify }}</li>{{ end }}
+        </ul>
+        {{ with .highlight }}
+        <p class="mt-4 mb-0 text-center" style="color: #3F7A57; font-size: 19px;">{{ . | markdownify }}</p>
+        {{ end }}
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}
+
+<!-- what happens on the call -->
+{{ with .Params.the_call }}
+<section class="section" style="background-color: #E6ECE5;">
+  <div class="container">
+    <div class="row justify-content-center gy-4">
+      <div class="col-12 text-center">
+        <h2 class="section-title mb-2">{{ .title | markdownify }}</h2>
+      </div>
+      {{ range $i, $s := .steps }}
+      <div class="col-lg-4 col-md-6 col-12">
+        <div class="bg-white rounded-2 p-4 h-100">
+          <p class="h5 mb-1" style="font-size: 22px; font-variant-numeric: lining-nums; color: #50956D;">0{{ add $i 1 }}</p>
+          <h3 class="h5 mb-2" style="font-size: 20px;">{{ $s.name }}</h3>
+          <p class="mb-0" style="font-size: 17px; color: #333;">{{ $s.content | markdownify }}</p>
+        </div>
+      </div>
+      {{ end }}
+      <div class="col-12 text-center mt-4">
+        <a href="{{ $link | safeURL }}" class="btn btn-primary" target="_blank" rel="noopener" data-pixel-event="Contact">{{ $label }}</a>
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}
+
+<!-- first testimonial -->
+{{ with .Params.testimonial_before_about }}{{ partial "inline/landing-testimonial.html" . }}{{ end }}
+
+<!-- about -->
+{{ with .Params.about }}
+<section class="section">
+  <div class="container">
+    <div class="row justify-content-center align-items-center gy-4">
+      {{ with .image }}
+      <div class="col-lg-3 col-md-4 col-6 text-center">
+        {{ partial "image" (dict "Src" . "Alt" "Cristina Coffey, founder of InnerShift" "Class" "rounded-circle w-100" "Command" "Fill" "Size" "400x400") }}
+      </div>
+      {{ end }}
+      <div class="col-lg-6 col-md-8 col-12">
+        <h2 class="section-title mb-3">{{ .title | markdownify }}</h2>
+        <p style="font-size: 18px; color: #333;">{{ .content | markdownify }}</p>
+        {{ with .link }}<a href="{{ . | relLangURL }}" class="btn btn-link px-0">{{ $.Params.about.link_label }}<i class="fas fa-angle-right"></i></a>{{ end }}
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}
+
+<!-- second testimonial -->
+{{ with .Params.testimonial }}{{ partial "inline/landing-testimonial.html" . }}{{ end }}
+
+<!-- closing call to action -->
+{{ with .Params.closing }}
+<section class="section">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8 col-12 text-center">
+        <h2 class="section-title">{{ .title | markdownify }}</h2>
+        <p class="mb-4" style="font-size: 19px;">{{ .content | markdownify }}</p>
+        <a href="{{ $link | safeURL }}" class="btn btn-primary" target="_blank" rel="noopener" data-pixel-event="Contact">{{ $label }}</a>
+        {{ with .reminder }}
+        <p class="mt-5 mb-0" style="font-size: 14px; color: #666;"><em>{{ . }}</em></p>
+        {{ end }}
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}
+
+{{ end }}
+
+{{ define "partials/inline/landing-testimonial.html" }}
+<section class="section bg-light">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-7 col-12 text-center">
+        <h2 class="h4 mb-4"><i>{{ .title | markdownify }}</i></h2>
+        <p style="font-size: 19px;"><i>“{{ .content | markdownify }}”</i></p>
+        <p class="mb-0"><b>{{ .name }}</b></p>
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}
