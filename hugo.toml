@@ -28,6 +28,11 @@ target = "assets"
 source = "hugo_stats.json"
 target = "assets/watching/hugo_stats.json"
 
+# Project static files (e.g. service-worker.js) take priority over the theme's modules
+[[module.mounts]]
+source = "static"
+target = "static"
+
 
 ############################# Build ##############################
 [build]
