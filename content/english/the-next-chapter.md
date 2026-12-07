@@ -1,0 +1,70 @@
+---
+title: "The Next Chapter: a free leadership session"
+description: "A free one-hour online session for leaders, with Cristina Coffey (InnerShift) and Anna O'Donovan (Future Me Coaching). Tuesday 19 January 2027, 1–2pm Irish time."
+layout: "landing"
+draft: false
+# Landing page for the free session on 19 January (for ads and posts). It is not in the menu.
+
+booking_link: "https://cal.com/the-next-chapter-a-free-leadership-session"
+button_label: "Save your free place"
+pixel_event: "Lead"
+
+hero:
+  eyebrow: "Free online session · Tuesday 19 January, 1–2pm"
+  title_first: "Unstoppable on the outside, "
+  title_second: "drained on the inside?"
+  content: "A free one-hour session for leaders who keep delivering for everyone around them, and quietly run on empty. <br>Come up for air, and leave with two practices you can use straight away."
+  note: "Online · 60 minutes · Free · Camera on or off, your choice"
+  quote: "From the moment we began, Cristina created a space that felt deeply safe, grounded, and sacred."
+  quote_name: "Karen Dwyer"
+
+for_you:
+  title: "🌿 This session is for you if…"
+  items:
+    - "You lead a team, a business or an organisation"
+    - "You're the one everyone counts on, and you've started to wonder what it's costing you"
+    - "You've read the books, but under pressure the old patterns win"
+    - "You keep telling yourself \"I can live with this\""
+    - "You're curious about who you are beneath the role"
+  highlight: "_None of this means you're failing. Often it's a signal worth listening to._"
+
+the_call:
+  title: "🪷 What happens in the hour"
+  steps:
+    - name: "Slow down and ground"
+      content: "We start by stepping out of the day for a few minutes, so you can actually arrive."
+    - name: "Two practices"
+      content: "We share two simple practices that helped us, ones you can take straight back into your work and your week."
+    - name: "The Next Chapter"
+      content: "A short introduction to our ten-week programme for leaders, and time for your questions. No pressure to join."
+
+testimonial_before_about:
+  title: "Releasing Stress and Finding Relief"
+  content: "From the very beginning, I felt safe, comfortable and able to trust. You have such a lovely way about you, and I immediately felt I was in a safe space."
+  name: "Vanessa"
+
+hosts:
+  title: "🧭 Who you'll meet"
+  intro: "Between us, we've spent decades in leadership, business and education. We know how easy it is to understand the ideas and still lead the same way."
+  link_label: "Find out more"
+  people:
+    - name: "Cristina Coffey"
+      role: "InnerShift"
+      image: "images/cristina-coffey.jpg"
+      content: "Cristina spent nearly twenty years in leadership and innovation, as a founder and as Chief Strategy Officer at EpiSensor. She knows high-pressure environments from the inside. Today she creates a safe, grounded space where leaders can slow down, see clearly and come home to themselves."
+      link: "/about"
+    - name: "Anna O'Donovan"
+      role: "Future Me Coaching"
+      image: "images/anna-odonovan.png"
+      content: "Anna helps people find clarity and confidence at moments of change. She brings broad experience from education, industry and business, and for five years supported entrepreneurs to start their own businesses."
+      link: "https://futuremecoaching.ie/"
+
+next_step:
+  title: "📖 What comes next"
+  content: "**The Next Chapter** is a ten-week programme for up to eight leaders, starting in early February. Five small-group sessions, one book chapter at a time, with one-to-one coaching in between and support to put it into practice in your real work. <br><br>Who you think you are is a story. You can write a different one. <br><br>The free session is the easiest way to find out whether it's for you."
+
+closing:
+  title: "✨ Come up for air"
+  content: "One hour. Two practices. No performance, no pressure."
+  reminder: "This session is coaching, not therapy or a crisis service. If you're in distress or need immediate support, please contact your local emergency services or a mental health helpline."
+---
