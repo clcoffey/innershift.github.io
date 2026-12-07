@@ -1,3 +1,3 @@
- [Full Documentation](https://docs.gethugothemes.com/bigspring/?ref=github).
+ [Full Documentation](https://docs.gethugothemes.com/bigspring/?ref=github)
 
 
