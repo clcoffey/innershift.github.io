@@ -1,0 +1,35 @@
+{{ define "main" }}
+{{ $link := .Params.meeting_link }}
+
+<section class="banner bg-light">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 mx-auto text-center">
+        <p class="mb-3" style="font-size: 15px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #344C3D;">{{ .Params.session_title }}</p>
+        <h1 class="mb-3" style="font-variant-numeric: lining-nums;">{{ .Params.session_when }}</h1>
+
+        {{ if $link }}
+        <p class="mb-4" style="font-size: 20px;">Welcome. Click below to join the session.</p>
+        <a href="{{ $link | safeURL }}" class="btn btn-primary" target="_blank" rel="noopener">Join the session</a>
+        {{ else }}
+        <p class="mb-4" style="font-size: 20px; font-variant-numeric: lining-nums;">{{ .Params.waiting_message }}</p>
+        <span class="btn btn-primary" role="link" aria-disabled="true" style="opacity: 0.45; cursor: not-allowed; pointer-events: none;">Join the session</span>
+        {{ end }}
+
+        <div class="mt-5 mx-auto text-start" style="max-width: 520px; font-size: 17px; color: #333;">
+          <p class="mb-2"><b>Before we start</b></p>
+          <ul class="mb-4" style="line-height: 1.8;">
+            <li>Find a quiet spot where you won't be interrupted for the hour</li>
+            <li>Bring a notebook and pen: we'll try two practices together</li>
+            <li>Camera on or off, whatever feels right for you</li>
+          </ul>
+          {{ with .Params.signup_link }}
+          <p class="mb-0" style="font-size: 15px; color: #555;">Not registered yet? <a href="{{ . | safeURL }}" target="_blank" rel="noopener" style="color: #3F7A57; text-decoration: underline;">Sign up for free here</a>.</p>
+          {{ end }}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{{ end }}
