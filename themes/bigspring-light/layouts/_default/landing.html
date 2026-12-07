@@ -131,11 +131,32 @@
 {{ with .Params.next_step }}
 <section class="section" style="background-color: #E6ECE5;">
   <div class="container">
-    <div class="row justify-content-center">
+    <div class="row justify-content-center gy-4">
       <div class="col-lg-8 col-12 text-center">
         <h2 class="section-title mb-3">{{ .title | markdownify }}</h2>
-        <p class="mb-0" style="font-size: 18px; color: #333; font-variant-numeric: lining-nums;">{{ .content | markdownify }}</p>
+        {{ with .content }}<p class="mx-auto mb-0" style="font-size: 19px; color: #333; max-width: 620px; font-variant-numeric: lining-nums;">{{ . | markdownify }}</p>{{ end }}
       </div>
+      {{ with .items }}
+      <div class="col-12"></div>
+      {{ range . }}
+      <div class="col-lg-3 col-md-4 col-12">
+        <div class="bg-white rounded-2 p-4 h-100">
+          <h3 class="h5 mb-2" style="font-size: 20px;">{{ .name }}</h3>
+          <p class="mb-0" style="font-size: 16px; color: #333; font-variant-numeric: lining-nums;">{{ .content | markdownify }}</p>
+        </div>
+      </div>
+      {{ end }}
+      {{ end }}
+      {{ with .quote }}
+      <div class="col-12 text-center mt-4">
+        <p class="mb-0" style="font-size: 24px; font-style: italic; color: #3F7A57;">{{ . | markdownify }}</p>
+      </div>
+      {{ end }}
+      {{ with .footer }}
+      <div class="col-12 text-center">
+        <p class="mb-0" style="font-size: 18px; color: #333;">{{ . | markdownify }}</p>
+      </div>
+      {{ end }}
     </div>
   </div>
 </section>
@@ -171,7 +192,7 @@
       <div class="col-lg-7 col-12 text-center">
         <h2 class="h4 mb-4"><i>{{ .title | markdownify }}</i></h2>
         <p style="font-size: 19px;"><i>“{{ .content | markdownify }}”</i></p>
-        <p class="mb-0"><b>{{ .name }}</b></p>
+        <p class="mb-0"><b>{{ .name }}</b>{{ with .role }}<span style="color: #555;">, {{ . }}</span>{{ end }}</p>
       </div>
     </div>
   </div>
