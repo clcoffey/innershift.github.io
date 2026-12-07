@@ -16,7 +16,7 @@ hero:
   content: "A free one-hour session for leaders who keep delivering for everyone around them, and quietly run on empty. <br>Come up for air, and leave with two practices you can use straight away."
   note: "Online · 60 minutes · Free · Camera on or off, your choice"
   quote: "From the moment we began, Cristina created a space that felt deeply safe, grounded, and sacred."
-  quote_name: "Karen Dwyer"
+  quote_name: "Karen Dwyer, Business owner"
 
 for_you:
   title: "🌿 This session is for you if…"
@@ -39,9 +39,10 @@ the_call:
       content: "A short introduction to our ten-week programme for leaders, and time for your questions. No pressure to join."
 
 testimonial_before_about:
-  title: "Releasing Stress and Finding Relief"
-  content: "From the very beginning, I felt safe, comfortable and able to trust. You have such a lovely way about you, and I immediately felt I was in a safe space."
-  name: "Vanessa"
+  title: "From stuck and scared to momentum"
+  content: "Anna has been instrumental in helping me transition from feeling stuck and scared to gaining momentum, courage, and optimism. She also created an incredibly safe space where I felt comfortable sharing my vulnerabilities without fear of judgment…"
+  name: "Davin"
+  role: "Founder"
 
 hosts:
   title: "🧭 Who you'll meet"
@@ -50,7 +51,7 @@ hosts:
   people:
     - name: "Cristina Coffey"
       role: "InnerShift"
-      image: "images/cristina-coffey.jpg"
+      image: "images/cristina-green.jpg"
       content: "Cristina spent nearly twenty years in leadership and innovation, as a founder and as Chief Strategy Officer at EpiSensor. She knows high-pressure environments from the inside. Today she creates a safe, grounded space where leaders can slow down, see clearly and come home to themselves."
       link: "/about"
     - name: "Anna O'Donovan"
@@ -61,7 +62,16 @@ hosts:
 
 next_step:
   title: "📖 What comes next"
-  content: "**The Next Chapter** is a ten-week programme for up to eight leaders, starting in early February. Five small-group sessions, one book chapter at a time, with one-to-one coaching in between and support to put it into practice in your real work. <br><br>Who you think you are is a story. You can write a different one. <br><br>The free session is the easiest way to find out whether it's for you."
+  content: "**The Next Chapter** is our ten-week programme for up to eight leaders, starting in early February."
+  items:
+    - name: "Learn together"
+      content: "Five small-group sessions, one book chapter at a time."
+    - name: "One-to-one coaching"
+      content: "Four private sessions in between, to work through what gets in the way."
+    - name: "Practice"
+      content: "Take each idea into your real work, with support when it gets hard."
+  quote: "Who you think you are is a story. You can write a different one."
+  footer: "The free session is the easiest way to find out whether it's for you."
 
 closing:
   title: "✨ Come up for air"
