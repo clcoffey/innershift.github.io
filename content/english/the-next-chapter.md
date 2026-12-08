@@ -15,8 +15,10 @@ hero:
   title_second: "drained on the inside?"
   content: "A free one-hour session for leaders who keep delivering for everyone around them, and quietly run on empty. <br>Come up for air, and leave with two practices you can use straight away."
   note: "Online · 60 minutes · Free · Camera on or off, your choice"
-  quote: "From the moment we began, Cristina created a space that felt deeply safe, grounded, and sacred."
-  quote_name: "Karen Dwyer, Business owner"
+  quote: "She guided me with such warmth and intuition that <mark style=\"background: #DDEAE1; color: #1F2E25; font-style: normal; padding: 0 4px; border-radius: 4px;\">insights surfaced I didn’t even realize were still within me</mark>… I’ve done a lot of coaching and courses over the years, but this session stands out as one of the most transformative things I’ve ever done."
+  quote_name: "Karen Dwyer"
+  quote_role: "Business owner"
+  quote_stars: "★★★★★"
 
 for_you:
   title: "🌿 This session is for you if…"
