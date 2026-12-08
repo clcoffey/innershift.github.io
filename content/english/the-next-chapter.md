@@ -15,10 +15,9 @@ hero:
   title_second: "drained on the inside?"
   content: "A free one-hour session for leaders who keep delivering for everyone around them, and quietly run on empty. <br>Come up for air, and leave with two practices you can use straight away."
   note: "Online · 60 minutes · Free · Camera on or off, your choice"
-  quote: "She guided me with such warmth and intuition that <mark style=\"background: #DDEAE1; color: #1F2E25; font-style: normal; padding: 0 4px; border-radius: 4px;\">insights surfaced I didn’t even realize were still within me</mark>… I’ve done a lot of coaching and courses over the years, but this session stands out as one of the most transformative things I’ve ever done."
+  quote: "[Cristina] guided me with such warmth and intuition that <mark style=\"background: #DDEAE1; color: #1F2E25; font-style: normal; padding: 0 4px; border-radius: 4px;\">insights surfaced I didn’t even realize were still within me</mark>… I’ve done a lot of coaching and courses over the years, but this session stands out as one of the most transformative things I’ve ever done."
   quote_name: "Karen Dwyer"
   quote_role: "Business owner"
-  quote_stars: "★★★★★"
 
 for_you:
   title: "🌿 This session is for you if…"
@@ -41,8 +40,7 @@ the_call:
       content: "A short introduction to our ten-week programme for leaders, and time for your questions. No pressure to join."
 
 testimonial_before_about:
-  title: "From stuck and scared to momentum"
-  content: "Anna has been instrumental in helping me transition from feeling stuck and scared to gaining momentum, courage, and optimism. She also created an incredibly safe space where I felt comfortable sharing my vulnerabilities without fear of judgment…"
+  content: "Anna has been instrumental in helping me transition <mark style=\"background: #DDEAE1; color: #1F2E25; font-style: normal; padding: 0 4px; border-radius: 4px;\">from feeling stuck and scared to gaining momentum, courage, and optimism</mark>. She also created an incredibly safe space where I felt comfortable sharing my vulnerabilities without fear of judgment…"
   name: "Davin"
   role: "Founder"
 
