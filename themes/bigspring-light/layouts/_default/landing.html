@@ -21,14 +21,7 @@
         <p class="mt-3 mb-0" style="font-size: 16px; color: #555;">{{ . }}</p>
         {{ end }}
         {{ with .quote }}
-        <figure class="mx-auto text-start bg-white" style="max-width: 620px; margin-top: 56px; margin-bottom: 0; padding: 28px 32px 24px; border-radius: 16px; border: 1px solid #C9DCCF; box-shadow: 0 6px 24px rgba(52, 76, 61, 0.08);">
-          <div aria-hidden="true" style="font-family: 'Playfair Display', serif; font-size: 64px; line-height: 0.6; color: #50956D; height: 28px;">“</div>
-          <blockquote style="font-size: 19px; line-height: 1.6; font-style: italic; color: #333; border: 0; padding: 0; margin: 0;">{{ . | safeHTML }}</blockquote>
-          <figcaption class="d-flex align-items-center gap-3 mt-3">
-            {{ with $.Params.hero.quote_image }}<div style="flex: 0 0 48px;">{{ partial "image" (dict "Src" . "Alt" $.Params.hero.quote_name "Class" "rounded-circle" "Command" "Fill" "Size" "96x96") }}</div>{{ end }}
-            <span style="font-size: 15px; color: #555;">{{ with $.Params.hero.quote_stars }}<span style="letter-spacing: 2px; color: #50956D;">{{ . }}</span><br>{{ end }}<b style="color: #1F2E25;">{{ $.Params.hero.quote_name }}</b>{{ with $.Params.hero.quote_role }}, {{ . }}{{ end }}</span>
-          </figcaption>
-        </figure>
+        <div style="margin-top: 56px;">{{ partial "inline/landing-quote-card.html" (dict "content" . "name" $.Params.hero.quote_name "role" $.Params.hero.quote_role "stars" $.Params.hero.quote_stars "image" $.Params.hero.quote_image) }}</div>
         {{ end }}
       </div>
     </div>
@@ -187,13 +180,19 @@
 {{ define "partials/inline/landing-testimonial.html" }}
 <section class="section bg-light">
   <div class="container">
-    <div class="row justify-content-center">
-      <div class="col-lg-7 col-12 text-center">
-        <h2 class="h4 mb-4"><i>{{ .title | markdownify }}</i></h2>
-        <p style="font-size: 19px;"><i>“{{ .content | markdownify }}”</i></p>
-        <p class="mb-0"><b>{{ .name }}</b>{{ with .role }}<span style="color: #555;">, {{ . }}</span>{{ end }}</p>
-      </div>
-    </div>
+    {{ partial "inline/landing-quote-card.html" . }}
   </div>
 </section>
+{{ end }}
+
+{{ define "partials/inline/landing-quote-card.html" }}
+<figure class="mx-auto text-start bg-white" style="max-width: 620px; margin-bottom: 0; padding: 28px 32px 24px; border-radius: 16px; border: 1px solid #C9DCCF; box-shadow: 0 6px 24px rgba(52, 76, 61, 0.08);">
+  <div aria-hidden="true" style="font-family: 'Playfair Display', serif; font-size: 64px; line-height: 0.6; color: #50956D; height: 28px;">“</div>
+  {{ with .title }}<p class="mb-2" style="font-family: 'Playfair Display', serif; font-size: 21px; color: #1F2E25;">{{ . | markdownify }}</p>{{ end }}
+  <blockquote style="font-size: 19px; line-height: 1.6; font-style: italic; color: #333; border: 0; padding: 0; margin: 0;">{{ .content | safeHTML }}</blockquote>
+  <figcaption class="d-flex align-items-center gap-3 mt-3">
+    {{ with .image }}<div style="flex: 0 0 48px;">{{ partial "image" (dict "Src" . "Alt" "" "Class" "rounded-circle" "Command" "Fill" "Size" "96x96") }}</div>{{ end }}
+    <span style="font-size: 15px; color: #555;">{{ with .stars }}<span style="letter-spacing: 2px; color: #50956D;">{{ . }}</span><br>{{ end }}<b style="color: #1F2E25;">{{ .name }}</b>{{ with .role }}, {{ . }}{{ end }}</span>
+  </figcaption>
+</figure>
 {{ end }}
