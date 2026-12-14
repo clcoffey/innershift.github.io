@@ -25,11 +25,11 @@ for_you:
     - "You lead a team, a business or an organisation"
     - "You're the one everyone counts on, and you've started to wonder what it's costing you"
     - "You carry everyone's load, at work and at home, and rarely get to put it down"
-    - "One more email, one more favour, one more \"quick question\", and it feels like the thing that could tip you over"
+    - "Even the smallest extra thing feels huge, like it could be the one that breaks you"
     - "You feel like the glue holding it all together, and you're afraid of what happens if you let go"
     - "You keep telling yourself \"I just need to get through this, then I'll slow down\", but the slowing down never comes"
     - "You've read the books, but under pressure the old patterns win"
-    - "You're curious about who you are beneath the role"
+    - "You're curious about who you are beneath the roles you play"
   highlight: "_None of this means you're failing. Often it's a signal worth listening to._"
 
 the_call:
