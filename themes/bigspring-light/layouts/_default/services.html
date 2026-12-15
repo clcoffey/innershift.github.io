@@ -1,0 +1,111 @@
+{{ define "main" }}
+
+<!-- banner -->
+{{ with .Params.banner }}
+<section class="banner bg-light">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-9 mx-auto text-center">
+        <h1 class="mb-4"><span style="color:#000000;">{{ .title_first }}</span><span style="color:#50956D;">{{ .title_second }}</span></h1>
+        <p class="mb-0" style="font-size: 21px;">{{ .content | markdownify }}</p>
+      </div>
+    </div>
+    <!-- overview cards -->
+    <div class="row justify-content-center gy-4 mt-4">
+      {{ range $.Params.programmes }}
+      <div class="col-lg-5 col-md-6 col-12">
+        <a href="#{{ .id }}" class="d-block bg-white h-100 text-start" style="padding: 28px 30px; border-radius: 16px; border: 1px solid #C9DCCF; box-shadow: 0 6px 24px rgba(52, 76, 61, 0.08); text-decoration: none; color: inherit;">
+          <p class="mb-2" style="font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #50956D;">{{ .for }}</p>
+          <h2 class="h4 mb-2">{{ .icon }} {{ .name }}</h2>
+          <p class="mb-3" style="font-size: 17px; color: #333;">{{ .summary | markdownify }}</p>
+          <span style="font-size: 15px; font-weight: 700; color: #3F7A57; font-variant-numeric: lining-nums;">{{ .card_facts }} →</span>
+        </a>
+      </div>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}
+
+<!-- programmes -->
+{{ range $i, $p := .Params.programmes }}
+<section class="section" id="{{ $p.id }}" style="{{ if eq (mod $i 2) 1 }}background-color: #E6ECE5;{{ end }} scroll-margin-top: 80px;">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-9 col-12">
+        <p class="mb-2 text-center" style="font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #50956D;">{{ $p.for }}</p>
+        <h2 class="section-title text-center mb-2">{{ $p.icon }} {{ $p.name }}</h2>
+        {{ with $p.tagline }}<p class="text-center mb-4" style="font-size: 20px; font-style: italic; color: #3F7A57;">{{ . | markdownify }}</p>{{ end }}
+        <p class="mb-4" style="font-size: 18px; color: #333; font-variant-numeric: lining-nums;">{{ $p.intro | markdownify }}</p>
+
+        {{ with $p.for_you }}
+        <h3 class="h5 mb-3" style="font-size: 20px;">This is for you if…</h3>
+        <ul class="mb-4" style="font-size: 17px; line-height: 1.8; color: #333;">
+          {{ range . }}<li class="mb-1">{{ . | markdownify }}</li>{{ end }}
+        </ul>
+        {{ end }}
+      </div>
+
+      {{ with $p.parts }}
+      <div class="col-12"></div>
+      <div class="col-lg-9 col-12"><h3 class="h5 mb-3" style="font-size: 20px;">{{ $p.parts_title }}</h3></div>
+      <div class="col-12"></div>
+      {{ range . }}
+      <div class="col-lg-3 col-md-4 col-12 mb-4">
+        <div class="bg-white rounded-2 p-4 h-100" style="border: 1px solid #DDE7DF;">
+          <h4 class="h5 mb-2" style="font-size: 19px; font-variant-numeric: lining-nums;">{{ .name }}</h4>
+          <p class="mb-0" style="font-size: 16px; color: #333; font-variant-numeric: lining-nums;">{{ .content | markdownify }}</p>
+        </div>
+      </div>
+      {{ end }}
+      {{ end }}
+
+      <div class="col-12"></div>
+      <div class="col-lg-9 col-12">
+        {{ with $p.leave_with }}
+        <h3 class="h5 mb-3 mt-2" style="font-size: 20px;">What you'll leave with</h3>
+        <ul class="mb-4" style="font-size: 17px; line-height: 1.8; color: #333;">
+          {{ range . }}<li class="mb-1">{{ . | markdownify }}</li>{{ end }}
+        </ul>
+        {{ end }}
+
+        {{ with $p.glance }}
+        <div class="bg-white mb-4" style="padding: 24px 28px; border-radius: 16px; border: 1px solid #C9DCCF;">
+          <h3 class="h5 mb-3" style="font-size: 20px;">At a glance</h3>
+          <ul class="mb-0 list-unstyled" style="font-size: 17px; line-height: 1.9; color: #333; font-variant-numeric: lining-nums;">
+            {{ range . }}<li><b>{{ .label }}:</b> {{ .value | markdownify }}</li>{{ end }}
+          </ul>
+        </div>
+        {{ end }}
+
+        <div class="text-center">
+          {{ range $p.buttons }}
+          <a href="{{ .link | safeURL }}" class="btn {{ if .secondary }}btn-outline-primary{{ else }}btn-primary{{ end }} m-2"{{ if strings.HasPrefix .link "http" }} target="_blank" rel="noopener"{{ end }}>{{ .label }}</a>
+          {{ end }}
+          {{ with $p.button_note }}<p class="mt-2 mb-0" style="font-size: 15px; color: #555; font-variant-numeric: lining-nums;">{{ . | markdownify }}</p>{{ end }}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}
+
+<!-- not sure -->
+{{ with .Params.not_sure }}
+<section class="section bg-light">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8 col-12 text-center">
+        <h2 class="section-title mb-3">{{ .title | markdownify }}</h2>
+        <p class="mb-4" style="font-size: 18px; color: #333;">{{ .content | markdownify }}</p>
+        {{ range .buttons }}
+        <a href="{{ .link | safeURL }}" class="btn {{ if .secondary }}btn-outline-primary{{ else }}btn-primary{{ end }} m-2"{{ if strings.HasPrefix .link "http" }} target="_blank" rel="noopener"{{ end }}>{{ .label }}</a>
+        {{ end }}
+        {{ with .reminder }}<p class="mt-4 mb-0" style="font-size: 14px; color: #666;">{{ . | markdownify }}</p>{{ end }}
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}
+
+{{ end }}
