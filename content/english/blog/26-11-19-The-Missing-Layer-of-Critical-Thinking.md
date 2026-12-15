@@ -161,4 +161,6 @@ Meaningful change doesn't always begin with changing what happens around us. Som
 
 ---
 
-*If this gave you something to think about, and you'd like to look at the assumptions shaping how you work and lead, [book a free 30-minute Alignment Call](/alignment-call/). Let's talk about it, with no pressure and no expectations.*
+*If this gave you something to think about, and you'd like to look at the assumptions shaping how you work and lead, book a free 30-minute Alignment Call. Let's talk about it, with no pressure and no expectations.*
+
+<a href="https://cal.com/cristina-coffey/alignment" class="btn btn-primary" style="color: #fff; text-decoration: none;" target="_blank" rel="noopener">Book a Free Alignment Call</a>

@@ -53,4 +53,6 @@ To kick things off, I'd love to know: **what's the one thing that helps you catc
 
 ---
 
-*If any of this hits home, you don't have to work it out alone. [Book a free 30-minute Alignment Call](/alignment-call/) and let's talk about it, with no pressure and no expectations.*
+*If any of this hits home, you don't have to work it out alone. Book a free 30-minute Alignment Call and let's talk about it, with no pressure and no expectations.*
+
+<a href="https://cal.com/cristina-coffey/alignment" class="btn btn-primary" style="color: #fff; text-decoration: none;" target="_blank" rel="noopener">Book a Free Alignment Call</a>

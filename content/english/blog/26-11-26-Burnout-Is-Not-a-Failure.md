@@ -84,4 +84,6 @@ I'm exploring what recovery can look like in a series of reflections, starting w
 
 ---
 
-*If this sounds familiar, you don't have to work it out alone. [Book a free 30-minute Alignment Call](/alignment-call/) and let's talk about it, with no pressure and no expectations.*
+*If this sounds familiar, you don't have to work it out alone. Book a free 30-minute Alignment Call and let's talk about it, with no pressure and no expectations.*
+
+<a href="https://cal.com/cristina-coffey/alignment" class="btn btn-primary" style="color: #fff; text-decoration: none;" target="_blank" rel="noopener">Book a Free Alignment Call</a>

@@ -5,7 +5,7 @@ layout: "landing"
 draft: false
 # This page is for people arriving from ads. It is not in the menu.
 
-booking_link: "https://cal.com/cristina-coffey/alignment"
+booking_link: "https://cal.com/cristina-coffey/alignment-call"
 button_label: "Book your free Alignment Call"
 
 hero:

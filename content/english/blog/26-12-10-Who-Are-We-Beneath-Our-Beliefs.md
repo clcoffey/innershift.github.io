@@ -73,4 +73,4 @@ What's the last reaction you had that felt bigger than the moment, and who might
 
 *PS: This is my way. There are a million ways to heal, and different things resonate with different people. If this one speaks to you, I'd love to guide you through it. In a free 50-minute session, we'll slow down, drop into the feeling that's been coming up for you, and meet the part of you underneath it with curiosity, love and compassion. No pressure, no performance.*
 
-<a href="https://cal.com/cristina-coffey/free-coaching-with-guided-meditation" class="btn btn-primary" target="_blank" rel="noopener">Book a Free Guided Session</a>
+<a href="https://cal.com/cristina-coffey/free-coaching-with-guided-meditation" class="btn btn-primary" style="color: #fff; text-decoration: none;" target="_blank" rel="noopener">Book a Free Guided Session</a>
