@@ -47,7 +47,7 @@ The endless cycle leaves us empty inside.
 
 ### The Soul is Not Interested in Progress
 
-Meaning is found not in output, but in **presence**.  
+[Meaning is found not in output](/blog/burnout-not-a-failure/), but in **presence**.  
 Avoiding the descent inward leads to fragmentation, disconnection, and exhaustion (and sometimes full [burnout](https://innershift.vercel.app/blog/burnout-signal/) or the feeling that your life has become a [costume of achievement](https://innershift.vercel.app/blog/from-ceo-to-costume/)).
 
 > “The truth waits in silence, stillness, and the moments we tend to avoid.”  

@@ -62,7 +62,7 @@ The self you built to cope is no longer sufficient to contain the truth trying t
 
 ### InnerShift: Uncovering the Real Roots
 
-My healing journey began when my body and nervous system forced me to STOP. The key was not more self-improvement, but careful deconstruction and re-assembly of how I lived.
+[My healing journey](/blog/from-high-performance-to-innershift/) began when my body and nervous system forced me to STOP. The key was not more self-improvement, but careful deconstruction and re-assembly of how I lived.
 
 The InnerShift approach provides a **safe, grounded space** to begin that inner work:
 

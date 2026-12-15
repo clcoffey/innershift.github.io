@@ -49,7 +49,7 @@ Burnout doesn’t crash into your life overnight.
 It builds quietly in missed breaths, tired mornings, and the weight of doing more than your system can hold. At first, it feels like being “just a little tired.” Then the small things start to feel big. Focus fades. Your body tightens. Your mind races.
 
 Many high performers normalize this.  
-We tell ourselves, “I just need to push through.”
+We tell ourselves, “[I just need to push through](/blog/burnout-not-a-failure/).”
 
 But burnout isn’t a weakness. It’s a signal.  
 A gentle — or not so gentle — nudge from your system asking for something deeper: **space, not speed**.

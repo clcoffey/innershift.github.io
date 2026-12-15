@@ -63,7 +63,7 @@ The view from the top is beautiful, but it’s framed in someone else’s bluepr
 The stress of high-achievers isn’t just external; it’s **the emotional cost of maintaining a false identity**.  
 
 Wearing a mask year after year creates tension, exhaustion, and disconnection, the slow erosion leading to [burnout](/blog/burnout-signal/).  
-The deeper issue? We often inherit beliefs about worth and success that reward compliance and punish authenticity.  
+The deeper issue? We often [inherit beliefs about worth and success](/blog/who-are-we-beneath-our-beliefs/) that reward compliance and punish authenticity.  
 So even when we “have it all,” it can feel like we have nothing at all.
 
 > “When we wear the mask, we suppress the whisper of our soul until it becomes a shout we can no longer ignore.”  

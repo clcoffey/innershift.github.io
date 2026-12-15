@@ -56,7 +56,7 @@ It’s the version of you that is polished, productive, and rewarded by society.
 
 ### The Weight of Identification
 
-The pressure that high-achievers carry isn't just about workload; it’s the sheer exhaustion of maintaining a false identity. The problem arises when adaptation becomes identification. When you mistake the role for who you are, and the longer you wear that mask, the heavier it becomes. 
+The pressure that high-achievers carry [isn't just about workload](/blog/good-employees-carry-broken-systems/); it’s the sheer exhaustion of maintaining a false identity. The problem arises when adaptation becomes identification. When you mistake the role for who you are, and the longer you wear that mask, the heavier it becomes. 
 
 That deep ache you feel—that vague dissatisfaction that no promotion or amount of money can fill—often presages [burnout](/blog/burnout-signal/) or the slow hollowing-out that other posts call the [success mask](/blog/success-mask-burnout/). The authentic self can suffocate beneath decades of pretense.
 

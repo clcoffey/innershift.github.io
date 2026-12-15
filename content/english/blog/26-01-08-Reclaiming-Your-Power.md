@@ -51,7 +51,7 @@ That meaning often sounds like:
 - “This is going to go badly.”
 - “I’m about to be rejected, overwhelmed, or fail.”
 
-And here’s the important part: **we don’t choose these meanings consciously**, especially when we’re anxious or burned out. They are shaped by past experiences, conditioning, and a nervous system that is trying to protect us.
+And here’s the important part: **we don’t choose these meanings consciously**, especially when we’re anxious or burned out. They are shaped by [past experiences](/blog/who-are-we-beneath-our-beliefs/), conditioning, and a nervous system that is trying to protect us.
 
 ---
 
