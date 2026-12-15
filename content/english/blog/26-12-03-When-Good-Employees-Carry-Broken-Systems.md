@@ -145,6 +145,8 @@ It's that you're carrying far more than the work itself.
 
 ---
 
-*If you're the one holding it all together and it's starting to cost you, [book a free 30-minute Alignment Call](/alignment-call/). Let's talk about it, with no pressure and no expectations.*
+*If you're the one holding it all together and it's starting to cost you, book a free 30-minute Alignment Call. Let's talk about it, with no pressure and no expectations.*
+
+<a href="https://cal.com/cristina-coffey/alignment" class="btn btn-primary" style="color: #fff; text-decoration: none;" target="_blank" rel="noopener">Book a Free Alignment Call</a>
 
 **Sources:** Glassdoor research on burnout in 2026, as reported by [Healthcare Dive](https://www.healthcaredive.com/news/burnout-increasing-employee-confidence-at-a-record-low/821068/) (original at [Glassdoor](https://glassdoor.com/blog/worker-burnout-2026/)). Engineer accounts from a Reddit thread in r/SoftwareEngineerJobs, "[The best software engineers are burning out](https://www.reddit.com/r/SoftwareEngineerJobs/comments/1y9ymq8/the_best_software_engineers_are_burning_out/)".
