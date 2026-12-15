@@ -1,12 +1,13 @@
 ---
 title: "The Missing Layer of Critical Thinking: Learning to Question Ourselves"
+meta_title: "Critical Thinking at Work: Questioning Ourselves | InnerShift"
 date: 2026-11-19T10:00:00+00:00
 # author
 author: "Cristina Coffey"
 # post type (regular/featured)
 type: "regular"
 # meta description
-description: "What if the biggest obstacle to critical thinking isn't that we don't know how to question things, but that we don't question the assumptions we've stopped noticing? On shifting from within, for people, leaders and organisations in the age of AI."
+description: "Critical thinking in the age of AI starts with questioning our own assumptions. How learned behaviour shapes judgement at work, and what leaders can do."
 tags:
   - critical thinking
   - leadership
@@ -52,7 +53,7 @@ But the same process happens unconsciously throughout our lives, long before we 
 
 What's interesting is that we rarely revisit these adaptations. And this is where our ability to think critically about ourselves becomes important. Shifting from Within begins with recognising the patterns we have developed, understanding where they come from, and questioning whether they still belong in the life we live today.
 
-### When our past experiences override our present judgement
+### When past experiences override our judgement at work
 
 You might say, what does this have to do with critical thinking in the workplace?
 
@@ -83,7 +84,7 @@ Instead of brushing feelings off, instead of just staying quiet when we clearly 
 
 In other words, critical thinking isn't only about applying pre-learned judgement, but also about creating space between our past experiences and our present decisions.
 
-There is a deeper layer to this, though. Before we can change how we respond, we need to understand what is shaping that judgement in the first place. This is the work beneath the work: examining the experiences, beliefs and learned behaviours that influence our thinking, often without us realising it.
+There is a deeper layer to this, though. Before we can change how we respond, we need to understand what is shaping that judgement in the first place. This is the work beneath the work: examining the experiences, [beliefs](/blog/who-are-we-beneath-our-beliefs/) and learned behaviours that influence our thinking, often without us realising it.
 
 Take a seasoned marketing director who believes that LinkedIn messaging is still the best acquisition channel because it consistently delivered results in the past. A new employee might question that assumption because they learned in their previous job that customer behaviour and channel economics have changed since AI came into play. The director now has a choice: dismiss the challenge because it contradicts their experience; accept the new employee's experience as valid and consider that the world might have changed; or design experiments that surface the best way to reach new customers.
 

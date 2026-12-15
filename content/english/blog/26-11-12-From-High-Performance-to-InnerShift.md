@@ -1,12 +1,13 @@
 ---
 title: "From High Performance to InnerShift"
+meta_title: "From High Performance to Burnout and Back | InnerShift"
 date: 2026-11-12T10:00:00+00:00
 # author
 author: "Cristina Coffey"
 # post type (regular/featured)
 type: "regular"
 # meta description
-description: "Why I'm creating a space to explore burnout, clarity, and a different way of leading: my own story from high performance to burnout, and what helped me find my way back."
+description: "How burnout at 40 ended my high-performance career and started my InnerShift: what helped me recover, and why loneliness was the hardest part."
 tags:
   - burnout
   - leadership
@@ -46,7 +47,7 @@ With the way the world has been progressing over the past two years, I think mor
 
 I'm looking forward to sharing my journey, my learning and my practice, but my way is just one way. There are a million different ways to get to the same place, and I want to know what yours is: what are you trying, and what has worked for you so far?
 
-My next reflections focus on burnout, because that's where my story started, followed by my learning and everyday practices.
+My next reflection focuses on [burnout](/blog/burnout-not-a-failure/), because that's where my story started, followed by my learning and everyday practices.
 
 To kick things off, I'd love to know: **what's the one thing that helps you catch your breath when your life gets too loud?**
 

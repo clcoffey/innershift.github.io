@@ -1,12 +1,13 @@
 ---
 title: "Burnout is not a failure, it's a signal"
+meta_title: "Burnout Is Not a Failure, It's a Signal | InnerShift"
 date: 2026-11-26T10:00:00+00:00
 # author
 author: "Cristina Coffey"
 # post type (regular/featured)
 type: "regular"
 # meta description
-description: "What happens when work stops feeling meaningful and your body asks you to slow down. On AI pressure, the endless to-do list, the negotiation between brain and body, and a gentle practice to start reconnecting with yourself."
+description: "Burnout at 40, AI pressure and a body asking for deep rest. Why burnout is a signal, not a failure, and a gentle practice to reconnect with yourself."
 tags:
   - burnout
   - AI
@@ -25,7 +26,7 @@ You've built yourself up over the years: you've got the job, the family, the hom
 
 You are competing against your manager's AI, which spits out the work you usually take time to think through, polish and deliver with confidence. Now you are reviewing things you used to do, and you are wondering, "What's the point?" Your AI is talking to your boss's AI. You know what you would like to tell them, the red flags you would like to raise, but you also know what they would like to hear. And that's becoming the easy way out every day: getting AI to tell them what they want to hear. "It's not like they write those emails themselves anyway." So you move through the day not knowing the value you are creating anymore. Knowing there is more pressure, but not feeling ownership over the results. The meaning is gone. AI is taking the fun out of the little stuff you used to enjoy at work… Or at least for me, it did.
 
-### When the body joins in
+### Burnout symptoms: when the body joins in
 
 What's even more annoying, your body is ageing now too. You have hit 40, and you feel like your body's warranty just ended and things are starting to break down. Your back hurts, which means you can't run anymore, so the weight is starting to pile up. You have constant headaches, and you can't remember the last full day you got through without a Panadol or Nurofen to keep you going. You get home to your family and kids, and it feels like everyone just wants your attention; everyone needs a piece of you when you have no more energy to give. Your chest gets tighter, your hair is falling out, your joints are sore, you can't walk up two flights of stairs without pausing to catch your breath, and your brain, which used to run at 100 miles per hour, is now crawling at 2. You start thinking, maybe it's perimenopause. Maybe it's just my job; maybe if I change my job it will all get better. So you do, and it doesn't… Eventually, you think maybe it's me… Maybe I'm depressed…
 
@@ -77,7 +78,7 @@ As you move through recovering from burnout, other emotions like grief may show 
 
 Welcome to the start of the rest of your life. Your main job now is to peel back the layers, undo the beliefs that were imprinted on you by society, experiences, family and friends, and eventually discover who you really are at the core.
 
-I'm exploring what recovery can look like in a series of reflections, starting with the experience of burnout, then looking at burnout in organisations, and moving toward the questions and practices that helped me. (I might pepper in some posts about things that catch my attention in the tech world… I can't always stop my mind from exploring something shiny :-) )
+I'm exploring what recovery can look like in a series of reflections, starting with the experience of burnout, then looking at [burnout in organisations](/blog/good-employees-carry-broken-systems/), and moving toward the [questions and practices that helped me](/blog/who-are-we-beneath-our-beliefs/). (I might pepper in some posts about things that catch my attention in the tech world… I can't always stop my mind from exploring something shiny :-) )
 
 **How did burnout settle in for you, and what helped?**
 

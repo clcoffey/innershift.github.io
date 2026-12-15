@@ -1,12 +1,13 @@
 ---
 title: "What We Remember, and What We Carry"
+meta_title: "Why Family Pushes Our Buttons at Christmas | InnerShift"
 date: 2026-12-17T10:00:00+00:00
 # author
 author: "Cristina Coffey"
 # post type (regular/featured)
 type: "regular"
 # meta description
-description: "Why the people closest to us can still push our buttons, and what our reactions might reveal about ourselves. A reflection for Christmas dinners, family questions and standing in your truth with kindness."
+description: "Why the people closest to us still push our buttons at Christmas, what emotional triggers reveal about us, and how to stand in your truth with kindness."
 tags:
   - triggers
   - family
@@ -25,7 +26,7 @@ draft: false
 
 Maya Angelou's words have always stayed with me, but lately I am wondering about the hidden implications and weight that they carry. I believe we should treat people with kindness and respect. But what happens when protecting someone else's feelings means abandoning our own?
 
-That can become a slippery slope into people-pleasing. Kindness shouldn't require us to silence ourselves or step away from what we know to be true.
+That can become a slippery slope into people-pleasing, one of the quiet patterns behind [burnout](/blog/burnout-not-a-failure/). Kindness shouldn't require us to silence ourselves or step away from what we know to be true.
 
 ### The questions at Christmas dinner
 
@@ -35,7 +36,7 @@ When Mom asks the dreaded question: "Are you still single?" Or "Are you not thin
 
 So let's take this even further with the other side of the quote: remembering how someone made us feel. You can take Mom's words or actions and allow them to make you angry or upset. You can look at it as, "Why can't she understand me? Why does she have to be so mean?" and allow it to ruin your Christmas. But if you think about it, that is giving Mom so much power over you. Over your state of mind.
 
-### What a trigger points to
+### What an emotional trigger points to
 
 Over the last few years, I've learned that when someone hurts my feelings or triggers me, it can point to something in me that still needs care. That doesn't mean the other person is always right, or that I should ignore how they behave. It means I can pause before pointing the finger outward, look inward and stay curious by asking: What is this bringing up in me? I wonder why I'm reacting this way?
 
@@ -43,7 +44,7 @@ There's always a backstory. When I know who I am, someone else's words can't tou
 
 Feeling angry, sad, or just triggered tells me that, at some unconscious level, I identify with what they said or with the way they treated me. If there's no identification, there's no emotional charge, and I can reply from a place of curiosity, set a boundary without guilt, or let it go as the option that takes the least energy.
 
-There are many ways to trace the emotion to its actual origin. Not what just happened, but the true origin, which is most likely at some point in childhood. What you experience now is likely reminding you, subconsciously, of something that happened in the past, and your system reacts from that perspective. It tries to protect you; it tries to keep you safe.
+There are many ways to [trace the emotion to its actual origin](/blog/who-are-we-beneath-our-beliefs/). Not what just happened, but the true origin, which is most likely at some point in childhood. What you experience now is likely reminding you, subconsciously, of something that happened in the past, and your system reacts from that perspective. It tries to protect you; it tries to keep you safe.
 
 ### Learning it the hard way
 

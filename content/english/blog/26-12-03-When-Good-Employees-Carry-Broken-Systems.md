@@ -1,12 +1,13 @@
 ---
 title: "When Good Employees Carry Broken Systems"
+meta_title: "Invisible Work: Why Good Employees Burn Out | InnerShift"
 date: 2026-12-03T10:00:00+00:00
 # author
 author: "Cristina Coffey"
 # post type (regular/featured)
 type: "regular"
 # meta description
-description: "The organisational patterns behind burnout that workload alone cannot explain: the invisible glue work good employees carry, why leaders don't see it, and what happens when AI speeds up a broken system."
+description: "Burnout isn't only about workload. How invisible glue work, broken systems and AI pressure burn out your best people, and what leaders can do about it."
 tags:
   - burnout
   - leadership
@@ -36,7 +37,7 @@ Was anyone measuring her contribution, or only the part of it that was easiest t
 
 **Visible output is not the same as value created.**
 
-### The work nobody accounts for
+### Invisible work: the work nobody accounts for
 
 When people burn out, we usually look at workload first. Too many projects. Too many hours. Not enough resilience.
 
@@ -70,7 +71,7 @@ From the inside, it feels like never quite getting to your own work. Ending the 
 
 There is a difference between taking ownership and compensating for an organisation that isn't working.
 
-### Why leaders don't see it
+### Why leaders don't see the invisible work
 
 Leaders see outcomes. The project was delivered. The customer was looked after. The deadline was met.
 
@@ -118,7 +119,7 @@ People should still take ownership and help each other. Organisations just shoul
 
 If you recognise yourself in this, I want to say something clearly.
 
-Your burnout is not a personal failure. It's a signal. And often, it's a signal about the system you've been holding together.
+Your burnout is not a personal failure. [It's a signal](/blog/burnout-not-a-failure/). And often, it's a signal about the system you've been holding together.
 
 The work you do to keep things connected is real work. It counts, even when nobody is measuring it.
 

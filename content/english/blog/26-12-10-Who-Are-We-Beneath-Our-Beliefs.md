@@ -1,12 +1,13 @@
 ---
 title: "Who Are We Beneath “Our” Beliefs?"
+meta_title: "Limiting Beliefs Behind Burnout | InnerShift"
 date: 2026-12-10T10:00:00+00:00
 # author
 author: "Cristina Coffey"
 # post type (regular/featured)
 type: "regular"
 # meta description
-description: "What if some of the things you believe about yourself aren't true, but conclusions you reached a long time ago and never questioned? On the beliefs beneath burnout, and how I trace them back to their roots."
+description: "The limiting beliefs behind burnout, like \"I'll just do it myself\", and how to trace them back to their roots with meditation, love and compassion."
 tags:
   - burnout
   - limiting beliefs
@@ -28,7 +29,7 @@ I think this is a good follow-up to my [previous posts about burnout](/blog/burn
 
 Did you follow what she was saying? How many beliefs did you count in the 35-second video that "strong" people have? If you didn't count them, go ahead and listen again.
 
-### The beliefs hiding in plain sight
+### The limiting beliefs hiding in plain sight
 
 **"Burnout is the curse of the strong."** How do we define strong? And where does this definition come from? Strong usually hides beliefs such as: I should be able to handle everything; Asking for help means I'm incapable; Other people have it harder, so I shouldn't complain; Showing vulnerability is weakness.
 
@@ -46,7 +47,7 @@ We hear these sentences and nod. They sound like strength. That's exactly why we
 
 So how do we recognise them and, even more, how do we uninstall them? The good news is that they all show up in the body as emotions at some point or another. The more difficult part is identifying the belief, or chain of beliefs, that fits with the emotion.
 
-### How I find them
+### How I find them: tracing emotions back to their roots
 
 My way of working with emotions and beliefs is through meditation. The main reason meditation works is that it takes us out of our mind and into our body.
 
