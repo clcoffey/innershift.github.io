@@ -95,7 +95,7 @@ Because awareness says:
 
 This is especially important for [stress and anxiety patterns](../burnout-signal/). 
 
-Many anxious patterns are not trying to harm us, they are trying to protect us. 
+Many anxious patterns are not trying to harm us, [they are trying to protect us](/blog/who-are-we-beneath-our-beliefs/). 
 
 When we meet them with awareness instead of resistance, they no longer need to work so hard.
 

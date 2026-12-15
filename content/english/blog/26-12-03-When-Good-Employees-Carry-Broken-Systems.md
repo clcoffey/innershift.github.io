@@ -63,7 +63,7 @@ I know this pattern from the inside. I've always been the glue. I see a business
 
 It feels natural. It even feels like the right thing to do. And it's very easy for nobody to notice, sometimes including the person doing it.
 
-That's what makes this kind of burnout so hard to see. The people most likely to carry a broken system are the ones who care most. They notice the gaps. They can't walk past them. At first, it looks like ownership and initiative. It gets praised.
+That's what makes this kind of burnout so hard to see. The people most likely to carry a broken system are the ones who care most. They notice the gaps. They can't walk past them. At first, it looks like ownership and initiative. [It gets praised.](/blog/burnout-signal/)
 
 But over time, something shifts. The organisation starts to rely on them. Instead of fixing the gap, it leans on the person filling it. If you've ever heard a leader say, "I don't know what I'd do without them," it's very likely that employee is carrying more than their job description requires.
 

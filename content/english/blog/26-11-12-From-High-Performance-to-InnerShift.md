@@ -29,11 +29,11 @@ At the start of my career, a journalist wrote about me: "She never stops, she ju
 
 From the outside, my life looked perfect. The C-level job, perfect family and home, I had everything that anyone could want. But on the inside, I was burning out. The pressure that once energised me became too heavy to carry. I ignored all the signs: exhaustion, physical symptoms, sleepless nights, a mind that kept analysing and never stopped.
 
-This all happened as I turned 40. Talk about a mid-life crisis. :-) By the end of that year, my body screamed STOP!
+This all happened as I turned 40. Talk about a [mid-life crisis](/blog/midlife-breakthrough/). :-) By the end of that year, my body screamed STOP!
 
 ### Looking for the fix
 
-For a long time, I thought the answer was to push harder and find the right fix. So I approached healing the same way: I decided that "good enough", or "I can live with it", won't do anymore. I will get to the bottom of this and fix myself once and for all. And again, you guessed it, I was wrong. :-) My healing journey wasn't about finding a quick fix. It was about slowing down, looking inward and re-learning who I was at the core.
+For a long time, I thought the answer was to push harder and find the right fix. So I approached healing the same way: I decided that "good enough", or "I can live with it", won't do anymore. I will get to the bottom of this and fix myself once and for all. And again, you guessed it, I was wrong. :-) My healing journey wasn't about finding a quick fix. It was about slowing down, looking inward and re-learning [who I was at the core](/blog/from-cxo-to-costume/).
 
 I learned quickly that the beaten path wouldn't deliver the results I wanted. I had been in therapy for a year and still ended up in this place. So I started looking at alternative ways. I learned how to meditate, did somatic practices, and worked on nervous system regulation. I worked with shamans, travelled around Southeast Asia, continuously learning and healing. Eventually, I moved from survival mode to a grounded way of living where I take radical responsibility for my emotions and state of mind. Chronic conditions like eczema and psoriasis faded without medication. My stress lifted. My energy returned.
 

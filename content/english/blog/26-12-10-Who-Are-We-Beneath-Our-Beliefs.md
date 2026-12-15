@@ -41,7 +41,7 @@ Did you follow what she was saying? How many beliefs did you count in the 35-sec
 
 **"Carrying the weight of the world."** This is a heavy one. Here's what I hear: I'll look after myself when everything else is done; I don't have time for myself; I have to earn my rest; Disappointing someone means I've failed them; It's my responsibility to fix things.
 
-We hear these sentences and nod. They sound like strength. That's exactly why we never question them. The problem is that these beliefs run in the background, and we don't even notice them. They were installed in our operating system a long time ago, usually in childhood, to keep us safe. And they are still doing their jobs brilliantly.
+We hear these sentences and nod. They [sound like strength](/blog/success-mask-burnout/). That's exactly why we never question them. The problem is that these beliefs run in the background, and we don't even notice them. They were installed in our operating system a long time ago, usually in childhood, to keep us safe. And they are still doing their jobs brilliantly.
 
 "I'll just do it myself" and "I have to earn my rest" are the top layer. Underneath them there is usually something much older and much simpler: I'm not safe. I'm not enough. I'm not lovable. I'll be left alone. Those beliefs were born at home, but they don't stay there. They follow us to work, into meetings and deadlines and every "I'll just do it myself." And at the end of the day, they come back home with us, into our closest relationships. They are always there.
 
@@ -49,7 +49,7 @@ So how do we recognise them and, even more, how do we uninstall them? The good n
 
 ### How I find them: tracing emotions back to their roots
 
-My way of working with emotions and beliefs is through meditation. The main reason meditation works is that it takes us out of our mind and into our body.
+My way of [working with emotions](/blog/reclaiming-your-power/) and beliefs is through meditation. The main reason meditation works is that it takes us out of our mind and into our body.
 
 I sit with the emotion in meditation and visualise the part of me that feels it: how she sits, how she carries her body, the expression on her face. Then I ask, what does she remind me of? Without thinking, the first thing that comes to mind usually traces the emotion back to its roots, and it usually coincides with the moment a belief got installed.
 

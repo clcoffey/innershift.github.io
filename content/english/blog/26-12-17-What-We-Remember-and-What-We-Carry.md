@@ -34,11 +34,11 @@ As we all prepare for Christmas dinners and spending more time with our families
 
 When Mom asks the dreaded question: "Are you still single?" Or "Are you not thinking of having kids?" Or any other question that triggers you, what she really means is: I love you, and I want you to be safe and have a fulfilled life. Because she learned, when she was your age, that marriage and kids are what fulfilment looks like. You breaking that cycle could mean to her either that you might have a tougher life, or that now you are different, and someday you might not want to spend time with the family anymore. And she'll miss you.
 
-So let's take this even further with the other side of the quote: remembering how someone made us feel. You can take Mom's words or actions and allow them to make you angry or upset. You can look at it as, "Why can't she understand me? Why does she have to be so mean?" and allow it to ruin your Christmas. But if you think about it, that is giving Mom so much power over you. Over your state of mind.
+So let's take this even further with the other side of the quote: remembering how someone made us feel. You can take Mom's words or actions and allow them to make you angry or upset. You can look at it as, "Why can't she understand me? Why does she have to be so mean?" and allow it to ruin your Christmas. But if you think about it, that is [giving Mom so much power over you](/blog/reclaiming-your-power/). Over your state of mind.
 
 ### What an emotional trigger points to
 
-Over the last few years, I've learned that when someone hurts my feelings or triggers me, it can point to something in me that still needs care. That doesn't mean the other person is always right, or that I should ignore how they behave. It means I can pause before pointing the finger outward, look inward and stay curious by asking: What is this bringing up in me? I wonder why I'm reacting this way?
+Over the last few years, I've learned that when someone hurts my feelings or triggers me, it can point to something in me that still needs care. That doesn't mean the other person is always right, or that I should ignore how they behave. It means I can pause before pointing the finger outward, [look inward and stay curious](/blog/awareness-before-change/) by asking: What is this bringing up in me? I wonder why I'm reacting this way?
 
 There's always a backstory. When I know who I am, someone else's words can't touch me: they can't cause emotional pain. They can only cause reflection. After reflecting, I can decide whether to accept what they said as true, learn from it, or let it go.
 

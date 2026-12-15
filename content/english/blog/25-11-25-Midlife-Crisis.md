@@ -59,7 +59,7 @@ This process is similar to what happens with the persona in earlier life transit
 
 ### The Soul’s Summon
 
-I know this intimately. In many meetings I appeared composed while inside, I was burning out.  
+I know this intimately. In many meetings I appeared composed while inside, [I was burning out](/blog/from-high-performance-to-innershift/).  
 
 Eventually, my body and nervous system intervened. STOP.  
 That collapse became the doorway to something far more powerful: **my InnerShift**.

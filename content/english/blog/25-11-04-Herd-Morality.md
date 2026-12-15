@@ -20,7 +20,7 @@ slug: herd-morality
 draft: false
 ---
 
-From the moment you were born, the world began sculpting you. You learned to smile when praised and shrink when scolded. This conditioning led you to build a self that could survive, belong, and be loved in the collective theater of society.  
+From the moment you were born, the world began sculpting you. You learned to smile when praised and shrink when scolded. This [conditioning](/blog/missing-layer-of-critical-thinking/) led you to build a self that could survive, belong, and be loved in the collective theater of society.  
 
 But what if obeying society stole your energy and disconnected you from your truth?
 
