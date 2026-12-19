@@ -22,6 +22,11 @@ draft: false
 
 *Why the people closest to us can still push our buttons, and what our reactions might reveal about ourselves.*
 
+<figure style="max-width: 560px; margin: 0 auto 2.5rem;">
+<img src="https://images.unsplash.com/photo-1778694277039-5cbf0b9a1fcf?fm=jpg&q=80&w=1080&fit=max" alt="A table set for Christmas dinner" loading="lazy" style="width: 100%; height: auto; border-radius: 8px; display: block;">
+<figcaption style="font-size: 14px; color: #666; text-align: center; margin-top: 8px;">Photo by <a href="https://unsplash.com/@wamstudio">Romain Gal</a> on <a href="https://unsplash.com/">Unsplash</a></figcaption>
+</figure>
+
 > "I've learned that people will forget what you said, people will forget what you did, but people will never forget how you made them feel."
 > — Maya Angelou
 

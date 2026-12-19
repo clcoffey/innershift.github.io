@@ -15,12 +15,19 @@ tags:
   - rest
   - inner work
   - mindfulness
+images:
+  - "https://substack-post-media.s3.amazonaws.com/public/images/65e9e527-02af-4cd1-a964-9896d03ff307_1920x1281.jpeg"
 reading_time: "6 min"
 slug: burnout-not-a-failure
 draft: false
 ---
 
 *What happens when work stops feeling meaningful and your body asks you to slow down.*
+
+<figure style="max-width: 560px; margin: 0 auto 2.5rem;">
+<img src="https://substack-post-media.s3.amazonaws.com/public/images/65e9e527-02af-4cd1-a964-9896d03ff307_1920x1281.jpeg" alt="" loading="lazy" style="width: 100%; height: auto; border-radius: 8px; display: block;">
+<figcaption style="font-size: 14px; color: #666; text-align: center; margin-top: 8px;">Image by <a href="https://pixabay.com/users/engin_akyurt-3656355/">Engin Akyurt</a> from <a href="https://pixabay.com/">Pixabay</a></figcaption>
+</figure>
 
 You've built yourself up over the years: you've got the job, the family, the home… it all looks perfect from the outside. But on the inside, you are struggling to keep it all together. Your life is a continuous, never-ending list of things to do. Work is putting on more pressure, demanding more progress, more output, more growth. "You have AI now, what's stopping you?" "You should be able to get things done much faster." "You should be more productive"… but somehow you are not.
 

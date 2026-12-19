@@ -15,12 +15,19 @@ tags:
   - organisational culture
   - psychological safety
   - inner work
+images:
+  - "https://images.unsplash.com/photo-1620662831351-9f68f76d0b9a?fm=jpg&q=80&w=1080&fit=max"
 reading_time: "10 min"
 slug: missing-layer-of-critical-thinking
 draft: false
 ---
 
 *What if the biggest obstacle to critical thinking isn't that we don't know how to question things, but that we don't know how to question the assumptions we've stopped noticing?*
+
+<figure style="max-width: 560px; margin: 0 auto 2.5rem;">
+<img src="https://images.unsplash.com/photo-1620662831351-9f68f76d0b9a?fm=jpg&q=80&w=1080&fit=max" alt="" loading="lazy" style="width: 100%; height: auto; border-radius: 8px; display: block;">
+<figcaption style="font-size: 14px; color: #666; text-align: center; margin-top: 8px;">Photo by <a href="https://unsplash.com/@heyquilia">Quilia</a> on <a href="https://unsplash.com/">Unsplash</a></figcaption>
+</figure>
 
 On the 9th of November 2026, PwC announced a new [Critical Thinking and Judgment Certification](https://www.pwc.com/us/en/about-us/newsroom/critical-thinking-and-judgment-certificate-program.html) as AI transforms work. Their point: professionals have always built judgement by doing the work, and as AI takes on more of that foundational work, we need more intentional ways to practise critical thinking.
 
