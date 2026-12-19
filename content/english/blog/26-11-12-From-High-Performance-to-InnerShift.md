@@ -14,12 +14,19 @@ tags:
   - identity
   - inner work
   - personal growth
+images:
+  - "https://images.unsplash.com/photo-1688681171640-20cd32b62c7c?fm=jpg&q=80&w=1080&fit=max"
 reading_time: "4 min"
 slug: from-high-performance-to-innershift
 draft: false
 ---
 
 *Why I'm creating a space to explore burnout, clarity, and a different way of leading.*
+
+<figure style="max-width: 560px; margin: 0 auto 2.5rem;">
+<img src="https://images.unsplash.com/photo-1688681171640-20cd32b62c7c?fm=jpg&q=80&w=1080&fit=max" alt="" loading="lazy" style="width: 100%; height: auto; border-radius: 8px; display: block;">
+<figcaption style="font-size: 14px; color: #666; text-align: center; margin-top: 8px;">Photo by <a href="https://unsplash.com/@dmey503">Dan Meyers</a> on <a href="https://unsplash.com/">Unsplash</a></figcaption>
+</figure>
 
 For years, I knew how to get things done.
 

@@ -14,6 +14,8 @@ tags:
   - identity
   - meditation
   - inner work
+images:
+  - "https://i.ytimg.com/vi/K_2EG81ISSI/hqdefault.jpg"
 reading_time: "6 min"
 slug: who-are-we-beneath-our-beliefs
 draft: false

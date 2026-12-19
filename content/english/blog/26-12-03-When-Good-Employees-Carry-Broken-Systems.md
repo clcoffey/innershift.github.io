@@ -14,12 +14,19 @@ tags:
   - organisational culture
   - AI
   - invisible work
+images:
+  - "https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?fm=jpg&q=80&w=1080&fit=max"
 reading_time: "7 min"
 slug: good-employees-carry-broken-systems
 draft: false
 ---
 
 *The organisational patterns behind burnout that workload alone cannot explain.*
+
+<figure style="max-width: 560px; margin: 0 auto 2.5rem;">
+<img src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?fm=jpg&q=80&w=1080&fit=max" alt="" loading="lazy" style="width: 100%; height: auto; border-radius: 8px; display: block;">
+<figcaption style="font-size: 14px; color: #666; text-align: center; margin-top: 8px;">Photo by <a href="https://unsplash.com/@freestocks">freestocks</a> on <a href="https://unsplash.com/">Unsplash</a></figcaption>
+</figure>
 
 A friend of mine was put on a performance improvement plan.
 
