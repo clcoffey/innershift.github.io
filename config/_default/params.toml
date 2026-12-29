@@ -95,7 +95,7 @@ username = ""  # your username
 google = ""   # Your verification code
 bing = ""     # Your verification code
 baidu = ""    # Your verification code
-facebook = "" # Your verification code
+facebook = "dv8cfylmfr0wnxkjh5wq3wx0o7apmf" # Meta domain verification
 mastodon = "" # Your verification code
 
 # cookies (theme's old notice-only banner, now replaced by themes/bigspring-light/layouts/partials/innershift-consent.html)
